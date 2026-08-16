@@ -27,99 +27,12 @@ event-driven services that run under real latency budgets, and RAG systems that 
 you can actually trace back to a source.
 
 ```yaml
-location:   Hyderabad, India
-current:    Software Engineer Intern @ EverUptime Technologies
-previously: AI Agent & Automation Intern @ Growstack Inc.
-degree:     B.Tech CSE (AI/ML & Data Science)
-focus:      [distributed systems, event-driven backends, RAG, agentic AI]
-open_to:    Backend / AI Engineering roles
+location: Hyderabad, India
+role:     Backend & AI Engineer
+degree:   B.Tech CSE (AI/ML & Data Science)
+focus:    [distributed systems, event-driven backends, RAG, agentic AI]
+open_to:  Backend / AI Engineering roles
 ```
-
----
-
-## By the numbers
-
-<table>
-<tr>
-<td align="center"><h3>2s</h3>End-to-end telemetry SLA<br/>held in production</td>
-<td align="center"><h3>90s → 4s</h3>RAG restart processing,<br/>via incremental indexing</td>
-<td align="center"><h3>95%</h3>Peak document triage<br/>confidence</td>
-<td align="center"><h3>30%</h3>Faster QA turnaround<br/>from reusable BDD suites</td>
-</tr>
-</table>
-
----
-
-## Experience
-
-### Software Engineer Intern — EverUptime Technologies
-`Feb 2026 - Present`
-
-Backend modules for a globally deployed data-center telemetry platform.
-
-- Build backend services in **C# / .NET** for real-time telemetry held to a strict latency budget
-- Tuned payload processing on the hot path to raise throughput per transfer
-- Ship production microservices over **Azure Service Bus, Event Grid, Event Hub, MQTT, AMQP**
-- Contribute across globally deployed distributed services
-
-### AI Agent & Automation Intern — Growstack Inc.
-`Apr 2025 - Jan 2026`
-
-LLM-powered agent workflows and the automation framework behind them.
-
-- Designed modular **AI agents** and LLM workflows automating backend processes against live APIs
-- Built reusable UI and API automation in **Java, Selenium, JUnit, Cucumber, REST Assured**
-- Cut QA turnaround by **30%** and authored the reusable test documentation behind it
-
----
-
-## Featured Projects
-
-### Enterprise Content Intelligence — RAG Agent
-> A Dockerized retrieval system that answers from your documents, with citations you can check.
-
-Ingests multi-format enterprise documents, builds a vector knowledge base, and answers with
-source attribution. A four-tier triage classifier routes documents by folder → filename → regex → LLM.
-
-**Engineering highlights**
-- Incremental SHA-256 file manifest cut restart processing from **90s to 4s**
-- Hybrid k-NN + metadata search with **CrossEncoder re-ranking**
-- Triage classification at up to **95% confidence**
-- OCR ingestion, persistent chat history, live metrics dashboard
-
-`Python` `OpenSearch` `Groq / Llama 3.3 70B` `Streamlit` `Tesseract OCR` `Docker` `Pydantic`
-
----
-
-### Real-Time Telemetry Platform
-> Data-center telemetry moving under a 2-second end-to-end SLA.
-
-Production platform monitoring global data-center infrastructure. I own key backend modules
-end to end, tune the payload path for throughput, and integrate high-throughput event pipelines
-across globally deployed microservices.
-
-**Engineering highlights**
-- Held to a **2-second** end-to-end SLA in production
-- **6 messaging protocols** integrated across the ingestion path
-- High-throughput MQTT / AMQP event pipelines
-- Distributed, event-driven service architecture
-
-`C#` `.NET` `Azure Service Bus` `Event Grid` `Event Hub` `MQTT` `AMQP` `Microservices`
-
----
-
-### Automation Testing Framework
-> BDD suites that made coverage scale across teams instead of per project.
-
-Automated UI and API test suites for Spring Boot microservices, with reusable Cucumber steps
-so new services inherit coverage rather than rebuilding it.
-
-**Engineering highlights**
-- **30%** faster QA turnaround
-- Reusable BDD step library shared across services
-- Integrated API and UI layers in one pipeline
-
-`Java` `Spring Boot` `Selenium` `JUnit` `TestNG` `Maven` `REST Assured`
 
 ---
 
@@ -161,7 +74,7 @@ so new services inherit coverage rather than rebuilding it.
 
 | | |
 |---|---|
-| 🥇 | **Winner** — AI Agent Competition, earning an internship and Certificate of Excellence at Growstack Inc. |
+| 🥇 | **Winner** — AI Agent Competition, and Certificate of Excellence |
 | 🏅 | **Top 5%** — College Coding Contest |
 | 🚀 | **Smart India Hackathon** — Participant |
 
