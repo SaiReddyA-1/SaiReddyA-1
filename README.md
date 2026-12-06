@@ -10,7 +10,6 @@
 <a href="mailto:saireddy.annamareddy@gmail.com"><img src="https://img.shields.io/badge/Email-2B4FD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/saireddy0annamareddy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/SaiReddyA-1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Replace the href below with your live portfolio URL once it is deployed. -->
 <a href="https://saireddy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-141311?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
@@ -51,35 +50,16 @@ Ingests enterprise documents of any format, classifies them with metadata and an
 
 ## Tech Stack
 
-**Languages**
+| | |
+|---|---|
+| **Languages** | <img height="30" src="https://skillicons.dev/icons?i=ts,js,python,cs,java,cpp&perline=12" alt="Languages" /> |
+| **Backend** | <img height="30" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet,spring,react&perline=12" alt="Backend" /> |
+| **Data and messaging** | <img height="30" src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq,kafka,mongodb,mysql&perline=12" alt="Data and messaging" /> |
+| **Cloud and DevOps** | <img height="30" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,linux,git&perline=12" alt="Cloud and DevOps" /> |
+| **AI and ML** | <img height="30" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=12" alt="AI and ML" /> |
+| **Testing** | <img height="30" src="https://skillicons.dev/icons?i=vitest,selenium,postman&perline=12" alt="Testing" /> |
 
-<img src="https://skillicons.dev/icons?i=cs,java,python,cpp,javascript,typescript,html,css" alt="Languages" />
-
-**Backend & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=dotnet,spring,nodejs,express,fastapi,react" alt="Backend" />
-
-**Cloud, Messaging & DevOps**
-
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,kafka,git,github,linux" alt="Cloud and DevOps" />
-
-`Azure Service Bus` · `Event Grid` · `Event Hub` · `MQTT` · `AMQP` · `Mosquitto`
-
-**AI & Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML" />
-
-`RAG Pipelines` · `Agentic AI` · `LLM Integration` · `Vector Search` · `OpenSearch` · `BERT` · `Prompt Engineering`
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Databases" />
-
-**Testing & QA**
-
-<img src="https://skillicons.dev/icons?i=selenium,postman" alt="Testing" />
-
-`JUnit` · `TestNG` · `REST Assured` · `Cucumber (BDD)` · `Integration Testing`
+`RAG pipelines` `Agentic AI` `Vector search` `OpenSearch` `Azure Service Bus` `Event Hub` `MQTT` `AMQP`
 
 ---
 
@@ -90,36 +70,6 @@ Ingests enterprise documents of any format, classifies them with metadata and an
 | 🥇 | **Winner**: AI Agent Competition, and Certificate of Excellence |
 | 🏅 | **Top 5%**: College Coding Contest |
 | 🚀 | **Smart India Hackathon**: Participant |
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SaiReddyA-1&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=2B4FD0&icon_color=2B4FD0&bg_color=00000000" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiReddyA-1&layout=compact&hide_border=true&langs_count=8&title_color=2B4FD0&bg_color=00000000" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=SaiReddyA-1&hide_border=true&background=00000000&ring=2B4FD0&fire=2B4FD0&currStreakLabel=2B4FD0" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaiReddyA-1&hide_border=true&bg_color=00000000&color=2B4FD0&line=2B4FD0&point=2B4FD0&area=true" alt="Contribution activity graph" />
-
-</div>
-
-<!--
-  NOTE on the two github-readme-stats.vercel.app images above: that service's
-  free public instance is intermittently over capacity (a known, recurring
-  issue upstream, not specific to this profile) and returns a "Something went
-  wrong" card instead of your stats when it is. streak-stats and the activity
-  graph run on a different service and are unaffected.
-
-  If the two stat cards look broken after publishing, self-host your own copy
-  (a few minutes, and it stays reliable): fork
-  github.com/anuraghazra/github-readme-stats, deploy the fork to your own
-  Vercel account, add a GH_TOKEN in that project's environment variables, and
-  swap the two URLs above to point at your deployment's domain instead of
-  github-readme-stats.vercel.app.
--->
 
 ---
 
