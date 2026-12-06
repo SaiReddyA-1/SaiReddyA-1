@@ -31,7 +31,6 @@ location: Hyderabad, India
 role:     Backend & AI Engineer
 degree:   B.Tech CSE (AI/ML & Data Science)
 focus:    [distributed systems, event-driven backends, RAG, agentic AI]
-open_to:  Backend / AI Engineering roles
 ```
 
 ---
@@ -133,7 +132,6 @@ AI agents · Enterprise RAG · Cloud-native services · Developer tools
 
 <br/>
 
-**Open to Backend and AI Engineering roles.**
 
 <a href="mailto:saireddy.annamareddy@gmail.com">saireddy.annamareddy@gmail.com</a>
 
