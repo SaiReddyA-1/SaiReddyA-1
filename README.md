@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2800&pause=900&color=2B4FD0&center=true&vCenter=true&width=680&lines=Backend+%26+AI+Engineer;I+build+systems+that+hold+under+load.;Distributed+systems+%7C+RAG+%7C+.NET+%7C+Python" alt="Backend and AI Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=2B4FD0&center=true&vCenter=true&width=820&lines=Backend+%26+AI+Engineer;I+build+systems+that+hold+under+load.;Distributed+systems+%7C+RAG+%7C+TypeScript+%7C+Python" alt="Backend and AI Engineer" />
 
 <h3>Jyothi Sai Reddy Annamareddy</h3>
 
