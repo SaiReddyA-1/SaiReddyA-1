@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2800&pause=900&color=2B4FD0&center=true&vCenter=true&width=680&lines=Backend+%26+AI+Engineer;I+build+systems+that+hold+under+load.;Distributed+systems+%7C+RAG+%7C+.NET+%7C+Python" alt="Backend and AI Engineer" />
 
-<h3>Jyothi SaiReddy Annamareddy</h3>
+<h3>Jyothi Sai Reddy Annamareddy</h3>
 
 <p><i>Production telemetry platforms, distributed microservices, and AI systems that ship.</i></p>
 
@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/saireddy0annamareddy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/SaiReddyA-1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <!-- Replace the href below with your live portfolio URL once it is deployed. -->
-<a href="https://github.com/SaiReddyA-1"><img src="https://img.shields.io/badge/Portfolio-141311?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://saireddy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-141311?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=SaiReddyA-1&style=flat-square&color=2B4FD0&label=Profile+views" alt="Profile views" />
@@ -33,6 +33,20 @@ degree:   B.Tech CSE (AI/ML & Data Science)
 focus:    [distributed systems, event-driven backends, RAG, agentic AI]
 open_to:  Backend / AI Engineering roles
 ```
+
+---
+
+## Featured Projects
+
+### [ExamOS: High-Stakes Exam Infrastructure](https://github.com/SaiReddyA-1/ExamOS-High-Stakes-Exam-Infrastructure)
+*Engineered for proof, not promises.* A national-scale recruitment exam run end to end (registration, payments, seat allocation, admit cards, answer sheet scanning, scoring) as eight event-driven services with a transactional outbox and idempotent consumers. A scenario runner injects real faults (gateway timeouts, duplicate callbacks, killed workers) and checks every guarantee against outside evidence. Allocates 9,00,000 seats in about a minute within a 160 MB heap.
+
+`TypeScript` `Node.js` `PostgreSQL` `RabbitMQ` `Redis` `Docker` `React`
+
+### [Enterprise Content Intelligence: RAG Platform](https://github.com/SaiReddyA-1/AI-Powered-Enterprise-Content-Intelligence-RAG-Agent)
+Ingests enterprise documents of any format, classifies them with metadata and answers questions with source citations. Incremental processing with a file manifest and SHA-256 deduplication, a sized design for scaling to 4 TB, fully dockerized.
+
+`Python` `OpenSearch` `Embeddings` `Reranking` `Streamlit` `Docker`
 
 ---
 
@@ -74,9 +88,9 @@ open_to:  Backend / AI Engineering roles
 
 | | |
 |---|---|
-| 🥇 | **Winner** — AI Agent Competition, and Certificate of Excellence |
-| 🏅 | **Top 5%** — College Coding Contest |
-| 🚀 | **Smart India Hackathon** — Participant |
+| 🥇 | **Winner**: AI Agent Competition, and Certificate of Excellence |
+| 🏅 | **Top 5%**: College Coding Contest |
+| 🚀 | **Smart India Hackathon**: Participant |
 
 ---
 
